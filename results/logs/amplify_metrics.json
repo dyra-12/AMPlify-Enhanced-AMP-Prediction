@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.9371,
+  "f1": 0.9366,
+  "recall": 0.9293,
+  "specificity": 0.9449,
+  "roc_auc": 0.9837,
+  "model": "AMPlify"
+}

@@ -1,0 +1,79 @@
+{
+  "train": [
+    {
+      "epoch": 1,
+      "loss": 0.48925,
+      "accuracy": 80.54
+    },
+    {
+      "epoch": 2,
+      "loss": 0.464787,
+      "accuracy": 81.93
+    },
+    {
+      "epoch": 3,
+      "loss": 0.441548,
+      "accuracy": 82.48
+    },
+    {
+      "epoch": 4,
+      "loss": 0.419471,
+      "accuracy": 83.89
+    },
+    {
+      "epoch": 5,
+      "loss": 0.398497,
+      "accuracy": 85.22
+    },
+    {
+      "epoch": 6,
+      "loss": 0.378572,
+      "accuracy": 86.39
+    },
+    {
+      "epoch": 7,
+      "loss": 0.359644,
+      "accuracy": 87.03
+    },
+    {
+      "epoch": 8,
+      "loss": 0.341662,
+      "accuracy": 87.92
+    },
+    {
+      "epoch": 9,
+      "loss": 0.324578,
+      "accuracy": 88.84
+    },
+    {
+      "epoch": 10,
+      "loss": 0.30835,
+      "accuracy": 89.59
+    },
+    {
+      "epoch": 11,
+      "loss": 0.292932,
+      "accuracy": 90.78
+    },
+    {
+      "epoch": 12,
+      "loss": 0.278285,
+      "accuracy": 93.53
+    },
+    {
+      "epoch": 13,
+      "loss": 0.264371,
+      "accuracy": 93.18
+    },
+    {
+      "epoch": 14,
+      "loss": 0.251153,
+      "accuracy": 94.13
+    },
+    {
+      "epoch": 15,
+      "loss": 0.238595,
+      "accuracy": 94.42
+    }
+  ]
+}

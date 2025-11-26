@@ -1,0 +1,43 @@
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at Rostlab/prot_bert_bfd and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a downstream task to be able to use it for predictions and inference.
+/usr/local/lib/python3.10/dist-packages/transformers/optimization.py:591: FutureWarning: This implementation of AdamW is deprecated and will be removed in a future version. Use the PyTorch implementation torch.optim.AdamW instead, or set `no_deprecation_warning=True` to disable this warning
+  warnings.warn(
+Epoch 1/15 - Training Loss: 0.489250
+Validation Loss: 0.386120
+Validation Accuracy: 80.5403036821435734
+Validation F1 Score: 76.3718061987694767
+Validation Sensitivity: 64.3533067294711003
+Validation Specificity: 95.2000000000000028
+Validation ROC AUC: 92.0507321477203249
+Saved best model
+Epoch 2/15 - Training Loss: 0.464787
+Validation Loss: 0.378398
+Validation Accuracy: 81.9335500554715139
+Validation F1 Score: 77.1655136029492184
+Validation Sensitivity: 65.2690145380736624
+Validation Specificity: 95.2000000000000028
+Validation ROC AUC: 92.2003616864426334
+Epoch 3/15 - Training Loss: 0.441548
+Validation Loss: 0.370830
+Validation Accuracy: 82.4841451168613560
+Validation F1 Score: 78.0582729290550219
+Validation Sensitivity: 65.8967299973648721
+Validation Specificity: 95.2000000000000028
+Validation ROC AUC: 92.2003616864426334
+Epoch 4/15 - Training Loss: 0.419471
+Epoch 5/15 - Training Loss: 0.398497
+Epoch 6/15 - Training Loss: 0.378572
+Epoch 7/15 - Training Loss: 0.359644
+Epoch 8/15 - Training Loss: 0.341662
+Epoch 9/15 - Training Loss: 0.324578
+Epoch 10/15 - Training Loss: 0.308350
+Epoch 11/15 - Training Loss: 0.292932
+Epoch 12/15 - Training Loss: 0.278285
+Epoch 13/15 - Training Loss: 0.264371
+Epoch 14/15 - Training Loss: 0.251153
+Epoch 15/15 - Training Loss: 0.238595
+Test Accuracy: 94.8299999999999983
+Test F1 Score: 94.8577064479602257
+Test Sensitivity: 93.1708088371193242
+Test Specificity: 95.4390695060629355
+Test ROC AUC: 98.5499357990446896
