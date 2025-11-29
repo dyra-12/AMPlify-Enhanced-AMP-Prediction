@@ -120,6 +120,60 @@ Linear Classifier (2 classes)
 
 ---
 
+## Visual Overview
+
+<div align="center">
+
+### End-to-End Pipeline
+
+![Pipeline diagram](docs/pipeline_diagram.png)
+
+<sub>Figure 1. End-to-end AMPlify-Enhanced pipeline from raw FASTA inputs through preprocessing, model training, evaluation, and visualization.</sub>
+
+---
+
+### ProtBERT Model Architecture
+
+![ProtBERT architecture](docs/protbert_architecture.png)
+
+<sub>Figure 2. Fine-tuned ProtBERT classifier with a [CLS]-based sequence representation followed by a dropout and linear prediction head for binary AMP classification.</sub>
+
+---
+
+### Training Dynamics: Loss and Accuracy
+
+![Training curves](results/plots/training_curves.png)
+
+<sub>Figure 3. Joint training curves showing ProtBERT loss minimization and accuracy improvement over epochs on the AMP/non-AMP classification task.</sub>
+
+---
+
+### ProtBERT Confusion Matrix
+
+![ProtBERT confusion matrix](results/plots/protbert_confusion_matrix.png)
+
+<sub>Figure 4. Confusion matrix highlighting true/false positives and negatives for ProtBERT on the held-out test set.</sub>
+
+---
+
+### Embedding Space Visualization
+
+![Embedding visualization](results/plots/embedding_visualization.png)
+
+<sub>Figure 5. 2D projection of ProtBERT sequence embeddings showing clear separation between AMP and non-AMP clusters.</sub>
+
+---
+
+### Attention Pattern Comparison
+
+![Attention comparison](results/plots/attention_comparison.png)
+
+<sub>Figure 6. Comparison of attention patterns between AMPlify-style BiLSTM and ProtBERT, illustrating broader context capture in the transformer model.</sub>
+
+</div>
+
+---
+
 ## Dataset
 
 ### Data Sources
